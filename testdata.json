@@ -1,0 +1,9 @@
+{
+    "username":"admin@email.com",
+    "password":"admin@123",
+    "name":"Chetan",
+    "interests":["Playwright","JavaScript","Python"],
+    "gender":"Male",
+    "state":"Maharashtra",
+    "hobbies":["Singing","Swimming","Playing"]
+}
